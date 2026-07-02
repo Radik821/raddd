@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корочки.есть</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md bg-white">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/logo.png" alt="Корочки.есть" height="30" class="me-2">
+        Корочки.есть
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="my-requests.html">Заявки</a></li>
+          <li class="nav-item"><a class="nav-link" href="create-request.html">Новая заявка</a></li>
+          <li class="nav-item"><a class="nav-link" href="admin-panel.html">Админ</a></li>
+          <li class="nav-item"><a class="nav-link" href="signin.html">Вход</a></li>
+          <li class="nav-item"><a class="nav-link" href="signup.html">Регистрация</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <!-- Слайдер с цветными блоками -->
+    <div id="logoSlider" class="carousel slide mb-5" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#logoSlider" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#logoSlider" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#logoSlider" data-bs-slide-to="2"></button>
+      </div>
+      <div class="carousel-inner rounded-4 overflow-hidden shadow-sm">
+        <div class="carousel-item active">
+          <div class="slider-block" style="background: linear-gradient(135deg, #1a4972, #2d7bb6);">
+            <h2>Образование для карьеры</h2>
+            <p>Получите новые навыки и сертификат</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="slider-block" style="background: linear-gradient(135deg, #b68a3a, #d4a853);">
+            <h2>Курсы ДПО</h2>
+            <p>Записывайтесь на обучение онлайн</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="slider-block" style="background: linear-gradient(135deg, #2d5a27, #4a8a3f);">
+            <h2>Новые возможности</h2>
+            <p>Повышайте квалификацию с нами</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#logoSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#logoSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <div class="text-center py-4">
+      <h1>Портал дополнительного профессионального образования</h1>
+      <p class="text-muted">Записывайтесь на курсы, отслеживайте статус и оставляйте отзывы</p>
+      <a href="signup.html" class="btn btn-primary px-4 py-2 mt-2">Начать обучение</a>
+    </div>
+
+    <footer class="text-center py-3">
+      <a href="#" class="text-decoration-none me-2">О портале</a>
+      <a href="#" class="text-decoration-none me-2">Контакты</a>
+      <a href="signin.html" class="text-decoration-none me-2">Вход</a>
+      <a href="signup.html" class="text-decoration-none me-2">Регистрация</a>
+      <span class="text-muted">© 2026 Корочки.есть</span>
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
